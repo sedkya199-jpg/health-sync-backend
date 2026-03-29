@@ -7,6 +7,7 @@ use App\Models\VitalSign;
 use App\Models\Notification;
 use Illuminate\Http\Request;
 
+
 class VitalSignController extends Controller
 {
     public function index()
